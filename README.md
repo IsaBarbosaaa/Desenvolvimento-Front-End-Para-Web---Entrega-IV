@@ -11,7 +11,7 @@ Este repositório contém a **entrega final** da Experiência Prática, consolid
 
 ---
 
-## 📌 Tecnologias utilizadas
+##  Tecnologias utilizadas
 
 - **HTML5** (estrutura semântica)
 - **CSS3** (layout responsivo, mobile-first)
@@ -22,7 +22,7 @@ Este repositório contém a **entrega final** da Experiência Prática, consolid
 
 ---
 
-## 📂 Estrutura do projeto
+##  Estrutura do projeto
 
 ```text
 /
@@ -39,7 +39,7 @@ Este repositório contém a **entrega final** da Experiência Prática, consolid
 
 ---
 
-## ♿ Acessibilidade (WCAG 2.1 — Nível AA)
+##  Acessibilidade (WCAG 2.1 — Nível AA)
 
 Principais recursos de acessibilidade implementados:
 
@@ -54,7 +54,7 @@ Principais recursos de acessibilidade implementados:
   - `aria-describedby` para instruções adicionais
 - Uso de atributos ARIA (`aria-label`, `aria-current`) para melhorar a experiência com leitores de tela
 
-### 🎨 Temas acessíveis
+###  Temas acessíveis
 
 Foi implementado um sistema de temas:
 
@@ -91,7 +91,7 @@ Funcionalidades:
 
 ---
 
-## 🚀 Otimização para produção
+##  Otimização para produção
 
 Foram realizadas as seguintes otimizações:
 
@@ -105,7 +105,7 @@ Foram realizadas as seguintes otimizações:
 
 ---
 
-## 🔄 Git, GitHub e GitFlow
+##  Git, GitHub e GitFlow
 
 O desenvolvimento do projeto utilizou:
 
@@ -129,7 +129,7 @@ Exemplos de mensagens utilizadas:
 
 ---
 
-## 📎 Páginas do projeto
+##  Páginas do projeto
 
 - `index.html` — Página inicial, missão, visão, valores e contato da ONG.
 - `projetos.html` — Projetos em andamento, voluntariado e doações.
